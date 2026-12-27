@@ -20,3 +20,19 @@ Create a GitHub repository and record baseline results.
 
 ## Week 1 Goal
 To understand my current skill level and prepare my programming environment for further learning.
+
+## Baseline Assessment Results
+
+I completed the initial baseline assessment covering basic programming and data literacy concepts.
+
+| Assessment Area | Result |
+|---|---|
+| Variables | Correct |
+| Basic Arithmetic | Correct |
+| Python Output Function | Correct |
+| Loops | Correct |
+| Data Analysis | Correct |
+
+**Score: 5/5**
+
+This assessment helped me understand basic programming concepts and identify my starting knowledge level.
